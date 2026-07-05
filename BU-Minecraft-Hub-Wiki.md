@@ -1,0 +1,1 @@
+This wiki will explain how to contribute changes to the website. The goal of this website is to be a community-maintained resource, and so I have made contributing as simple as editing a json file.
