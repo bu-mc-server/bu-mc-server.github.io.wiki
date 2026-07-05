@@ -1,4 +1,4 @@
-This page explains how to contribtute to the Icecway. You can add stations, lines, and turns to the Iceway map.
+This page explains how to contribtute to the Icecway. You can add stations, lines, and turns to the Iceway map. For each of these, you should fork the repo, make your desired changes, and submit a pr. Feel free to ping me to approve your pr on discord: @theholychickn.
 
 # Adding a station without extending a line
 
